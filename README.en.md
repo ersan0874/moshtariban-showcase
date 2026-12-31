@@ -11,7 +11,9 @@
   <img alt="By Toraj Mohseni" src="https://img.shields.io/badge/by-Toraj%20Mohseni-blue">
 </p>
 
-<p align="center"><img alt="Moshtariban logo" src="assets/logo.png" width="220"></p>
+<p align="center"><img alt="Moshtariban logo" src="assets/logo.png" width="110"></p>
+
+![Moshtariban today screen](assets/dashboard.jpg)
 
 Moshtariban is an enterprise customer management system (CRM) for companies: every customer has a file, follow-ups are reminded on time, and the manager sees who owns each file and where it stands. Unlike ready-made subscription CRMs, Moshtariban is deployed separately and privately for each company and arranged around your own sales process; your customer data stays in your own hands.
 
@@ -22,6 +24,7 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design and develop it, a
 - [The problem](#the-problem)
 - [How it works](#how-it-works)
 - [Features](#features)
+- [Gallery](#gallery)
 - [Architecture and technology](#architecture-and-technology)
 - [Status and roadmap](#status-and-roadmap)
 - [FAQ](#faq)
@@ -55,6 +58,26 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design and develop it, a
 | Multiple users with separate access | Each teammate sees only their own files |
 | Persian RTL interface, on phone and web | The sales team does today's follow-ups from anywhere |
 | Private deployment for your company | Customer data lives on your own server, not someone else's subscription service |
+
+## Gallery
+
+> Screenshots use demo data.
+
+![Today: today's and overdue reminders, new customers](assets/dashboard.jpg)
+
+*Today: today's and overdue reminders, new customers*
+
+![A customer file: stage, tags, reminders and notes](assets/main.jpg)
+
+*A customer file: stage, tags, reminders and notes*
+
+![Stages: customers in each sales stage](assets/stats.jpg)
+
+*Stages: customers in each sales stage*
+
+![Today screen on mobile](assets/mobile.jpg)
+
+*Today screen on mobile*
 
 ## Architecture and technology
 
